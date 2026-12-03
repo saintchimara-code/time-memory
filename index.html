@@ -211,7 +211,7 @@
           ballVY = offset * 420;
         } else if (ballVX > 0 && ballX + ballRadius >= computerX && ballX - ballRadius <= computerX + paddle.width && ballY + ballRadius >= computerY && ballY - ballRadius <= computerY + paddle.height) {
           ballX = computerX - ballRadius;
-          const offset = (ballY - (computerY + paddle.height / 2)) / (paddle.height / 2);
+          const offset = (ballY - (computerY + paddle.height / 1)) / (paddle.height / 1);
           ballVX = -Math.min(Math.abs(ballVX) * 1.06, 720);
           ballVY = offset * 420;
         }
@@ -286,7 +286,7 @@
 
       resetGame();
       cancelAnimationFrame(animationFrame);
-      animationFrame = requestAnimationFrame(frame);
+      animationFrame = requestAnimationFrame(Animationframe);
     })();
   </script>
 </body>
